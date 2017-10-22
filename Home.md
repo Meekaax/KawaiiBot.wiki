@@ -1,1 +1,2 @@
-Welcome to the KawaiiBot wiki!
+Hey, Hey, Heey! This is the KawaiiBot Wiki!_ 
+
